@@ -4,9 +4,15 @@ Downloads APKs of a GREEN Build APK run, writes version.json with build = the ru
 refuses if build <= previous release, pushes, then verifies the live page serves the new build and APK sizes."""
 import sys,os,json,subprocess,urllib.request,zipfile,io,time,datetime
 T=open('/tmp/gt').read().strip(); R='mohamedostafataher-spec/nilo-app'
+class NoRedir(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,*a,**k): return None
 def api(u,raw=False):
     rq=urllib.request.Request(u,headers={'Authorization':'Bearer '+T})
-    d=urllib.request.urlopen(rq,timeout=120).read(); return d if raw else json.loads(d)
+    try: d=urllib.request.build_opener(NoRedir).open(rq,timeout=120).read()
+    except urllib.error.HTTPError as e:
+        if e.code in (301,302,303,307) and raw: d=urllib.request.urlopen(e.headers['Location'],timeout=300).read()
+        else: raise
+    return d if raw else json.loads(d)
 rid,ver,*log=sys.argv[1:]
 run=api(f'https://api.github.com/repos/{R}/actions/runs/{rid}')
 assert run['name']=='Build APK' and run['conclusion']=='success','run not green'
