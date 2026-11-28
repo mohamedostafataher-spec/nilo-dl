@@ -26,7 +26,8 @@ for art in api(f'https://api.github.com/repos/{R}/actions/runs/{rid}/artifacts')
 j=json.load(open('version.json'))
 j.update(version=ver,date=datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'),arm64_bytes=os.path.getsize('Nilo.apk'),universal_bytes=os.path.getsize('Nilo-universal.apk'),commit=run['head_sha'][:7],build=build,ci_run=build,changelog=log)
 json.dump(j,open('version.json','w'))
-subprocess.check_call('git add -A && git commit -qm "release %s build=%d" && git push -q "https://x-access-token:%s@github.com/mohamedostafataher-spec/nilo-dl.git" HEAD:main'%(ver,build,T),shell=True)
+R="https://x-access-token:%s@github.com/mohamedostafataher-spec/nilo-dl.git"%T
+subprocess.check_call('git add -A && git commit -qm "release %s build=%d" && git pull -q --rebase "%s" main && git push -q "%s" HEAD:main'%(ver,build,R,R),shell=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 base='https://mohamedostafataher-spec.github.io/nilo-dl/'
 for i in range(20):
     try:
