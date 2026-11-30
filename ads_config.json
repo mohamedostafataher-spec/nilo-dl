@@ -1,1 +1,1 @@
-{"rewarded_daily":5,"inter_gap_min":30,"inter_daily":4,"interstitial":true,"rewarded":true,"native":true}
+{"rewarded_daily":6,"rewarded_gap_min":60,"inter_gap_min":30,"inter_daily":4,"inter_session":3,"grace_days":3,"interstitial":true,"rewarded":true,"native":true}
