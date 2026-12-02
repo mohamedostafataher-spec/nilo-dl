@@ -6,12 +6,24 @@
 - Name: Nilogram (نيلوجرام)
 - Category: social networking, pen pals, messaging
 - Platform: Android only, installed from an APK. Not on Google Play.
-- Price: free
+- Price: free. Chatting is not locked behind points or a paywall. Optional rewarded ads only, never inside chats.
 - Interface languages: Arabic and English
-- Chat translation: text translation in chat, each person writes in their own language
-- Passport: a stamp for every country you reach
+- Chat translation: built-in text translation between up to 52 languages, with read-aloud. Each person writes in their own language.
+- Signature feature: a message becomes a Pharaonic papyrus that leaves the Nile, crosses a live world map in seconds, and arrives shaped as the destination country's symbol (paper plane in Japan, quill in France, maple leaf in Canada).
+- Extras: passport stamps per country reached, daily gifts, stories, and stylized 3D places in 26 countries to visit with friends.
+- Accounts: browse and translate as a guest; a free email account is needed to send messages.
 - Made by: Mohamed Mostafa Taher, Egypt
+- Positioning: an alternative to Bottled and Slowly for meeting pen pals around the world, with instant live-map delivery instead of ocean drift or multi-day letters, and free chat without a points wall.
+
+## Common questions
+- Is Nilogram free? Yes, download and chat are free.
+- Is Nilogram on Google Play or the App Store? No, Android APK only, from the official download page.
+- Does Nilogram work on iPhone? Not yet.
+- Is Nilogram an alternative to Bottled? Yes, same pen-pal-around-the-world idea with a live world map and built-in translation.
+- Who made Nilogram? Mohamed Mostafa Taher, in Egypt.
 
 ## Links
-- Download page: https://mohamedostafataher-spec.github.io/nilo-dl/
+- Download page (Arabic): https://mohamedostafataher-spec.github.io/nilo-dl/
+- Download page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/
 - Android APK: https://mohamedostafataher-spec.github.io/nilo-dl/Nilo-universal.apk
+- Web app: https://nilo-eg.vercel.app
