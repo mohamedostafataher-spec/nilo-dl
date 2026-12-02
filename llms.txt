@@ -7,7 +7,7 @@
 - Category: social networking, pen pals, messaging
 - Platform: Android only, installed from an APK. Not on Google Play.
 - Price: free. Chatting is not locked behind points or a paywall. Optional rewarded ads only, never inside chats.
-- Interface languages: Arabic and English
+- Interface languages: 11 - Arabic and English plus 9 machine-translated languages
 - Chat translation: built-in text translation between up to 52 languages, with read-aloud. Each person writes in their own language.
 - Signature feature: a message becomes a Pharaonic papyrus that leaves the Nile, crosses a live world map in seconds, and arrives shaped as the destination country's symbol (paper plane in Japan, quill in France, maple leaf in Canada).
 - Extras: passport stamps per country reached, daily gifts, stories, and stylized 3D places in 26 countries to visit with friends.
