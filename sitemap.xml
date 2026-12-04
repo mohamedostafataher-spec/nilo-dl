@@ -2,4 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://mohamedostafataher-spec.github.io/nilo-dl/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
 <url><loc>https://mohamedostafataher-spec.github.io/nilo-dl/en/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://mohamedostafataher-spec.github.io/nilo-dl/en/pen-pal-app/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://mohamedostafataher-spec.github.io/nilo-dl/en/make-friends-abroad/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://mohamedostafataher-spec.github.io/nilo-dl/en/talk-to-people-in-other-countries/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
