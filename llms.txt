@@ -26,4 +26,6 @@
 - Download page (Arabic): https://mohamedostafataher-spec.github.io/nilo-dl/
 - Download page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/
 - Android APK: https://mohamedostafataher-spec.github.io/nilo-dl/Nilo-universal.apk
-- Web app: https://nilo-eg.vercel.app
+- Pen pal app page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/pen-pal-app/
+- Make friends abroad page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/make-friends-abroad/
+- Talk to people in other countries page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/talk-to-people-in-other-countries/
