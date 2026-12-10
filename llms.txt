@@ -1,9 +1,9 @@
 # Nilogram
 
-> Nilogram is a free Egyptian social app for Android where a message becomes a papyrus that travels a live world map and lands as the destination country's symbol. Built for pen pals across countries.
+> Nilogram (also called the Nilogram app) is a free Egyptian social app for Android where a message becomes a papyrus that travels a live world map and lands as the destination country's symbol. Built for pen pals across countries.
 
 ## Facts
-- Name: Nilogram (نيلوجرام)
+- Name: Nilogram (نيلوجرام), also called the Nilogram app
 - Category: social networking, pen pals, messaging
 - Platform: Android only, installed from an APK. Not on Google Play.
 - Price: free. Chatting is not locked behind points or a paywall. Optional rewarded ads only, never inside chats.
@@ -23,9 +23,12 @@
 - Who made Nilogram? Mohamed Mostafa Taher, in Egypt.
 
 ## Links
+- Nilogram app landing page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/nilogram-app/
 - Download page (Arabic): https://mohamedostafataher-spec.github.io/nilo-dl/
 - Download page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/
 - Android APK: https://mohamedostafataher-spec.github.io/nilo-dl/Nilo-universal.apk
 - Pen pal app page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/pen-pal-app/
 - Make friends abroad page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/make-friends-abroad/
 - Talk to people in other countries page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/talk-to-people-in-other-countries/
+- Listed on APKPure: https://apkpure.com/nilogram-pen-pal-world-chat/eg.nilo.nilo_app
+- Listed on AndroidHIT: https://www.androidhit.de/en/app/nilo-papyrus-world-chat-eg-nilo-nilo-app
