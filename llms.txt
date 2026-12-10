@@ -11,7 +11,7 @@
 - Chat translation: built-in text translation between up to 52 languages, with read-aloud. Each person writes in their own language.
 - Signature feature: a message becomes a Pharaonic papyrus that leaves the Nile, crosses a live world map in seconds, and arrives shaped as the destination country's symbol (paper plane in Japan, quill in France, maple leaf in Canada).
 - Extras: passport stamps per country reached, daily gifts, stories, and stylized 3D places in 26 countries to visit with friends.
-- Accounts: browse and translate as a guest; a free email account is needed to send messages.
+- Accounts: a free email account is needed to use the app; there is no guest mode.
 - Made by: Mohamed Mostafa Taher, Egypt
 - Positioning: an alternative to Bottled and Slowly for meeting pen pals around the world, with instant live-map delivery instead of ocean drift or multi-day letters, and free chat without a points wall.
 
@@ -23,12 +23,9 @@
 - Who made Nilogram? Mohamed Mostafa Taher, in Egypt.
 
 ## Links
-- Nilogram app landing page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/nilogram-app/
-- Download page (Arabic): https://mohamedostafataher-spec.github.io/nilo-dl/
-- Download page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/
-- Android APK: https://mohamedostafataher-spec.github.io/nilo-dl/Nilo-universal.apk
+- Download page and latest version: https://nilo-dl.vercel.app/
+- Latest version details (JSON): https://nilo-dl.vercel.app/version.json
+- Android APK (most phones): https://nilo-dl.vercel.app/Nilo.apk
+- Android APK (any phone, larger): https://nilo-dl.vercel.app/Nilo-universal.apk
+- Nilogram app page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/nilogram-app/
 - Pen pal app page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/pen-pal-app/
-- Make friends abroad page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/make-friends-abroad/
-- Talk to people in other countries page (English): https://mohamedostafataher-spec.github.io/nilo-dl/en/talk-to-people-in-other-countries/
-- Listed on APKPure: https://apkpure.com/nilogram-pen-pal-world-chat/eg.nilo.nilo_app
-- Listed on AndroidHIT: https://www.androidhit.de/en/app/nilo-papyrus-world-chat-eg-nilo-nilo-app
